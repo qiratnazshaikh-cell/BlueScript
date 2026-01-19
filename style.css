@@ -1,0 +1,280 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: sans-serif;
+}
+nav{
+    position: sticky;
+    top:0;
+    background-color:#1A1C1E;
+    height: 80px;
+    
+}
+.logo {
+    display: inline-block;
+    width: 25%;
+    height: 80px;
+    vertical-align: middle;
+    /* border: 2px solid blue; */
+    padding-left:  50px;
+}
+
+.img-logo {
+    width: 40px;
+    margin-top: 20px;  
+    border-radius: 50%;
+    border: 3px solid whitesmoke;
+}
+.logo-text {
+    display: inline-block;    /* Allows it to sit next to the image */
+    vertical-align: middle;    
+    color: white;
+    font-size: 24px;
+    margin-left: 10px;        /* Gap between the image and the text */
+    line-height: normal; 
+    /* border: 2px solid red; */
+    margin-bottom: 30px;
+}
+.logo-text span {
+    color: #007BFF;
+}
+.nav-links{
+    display: inline-block;
+    width: 74%;
+    text-align: right;
+    list-style: none;
+    vertical-align: middle;
+    padding-right: 30px;
+    /* border: 3px solid greenyellow; */
+}
+.nav-links li{
+    display: inline-block;
+    color: white;
+    /* border: 3px solid red; */
+    margin-left: 30px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.nav-links li:nth-last-child(1){
+    background-color: #007BFF;
+   padding: 8px 20px;
+    border-radius: 10px;  
+    transition: background 0.3s;
+}
+.nav-links li:nth-last-child(1):hover{
+    background-color: #0056b3;
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.5)
+}
+.hero-content, .hero-img {
+    display: inline-block;
+    width: 48%;              /* Two columns of 48% = 96% (leaves a 4% gap) */
+    vertical-align: middle;  /* Keeps both columns centered relative to each other */
+    white-space: normal;     /* Resets white-space so text wraps normally inside */
+    /* border: 2px solid red; */
+}
+/* Hero Section Styling */
+.hero {
+    background-color: #0B0E14; /* Deep Tech Background */
+    padding: 100px 50px;
+    white-space: nowrap; /* Essential for inline-block columns */
+    color: white;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #007BFF;
+}
+
+.hero-content p {
+    color: #A0A0A0;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.hero-btn {
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    padding: 15px 35px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0, 123, 255, 0.3);
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+    background-color: #0056b3;
+}
+
+.hero-img img {
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+
+/* Services Section Styling */
+.services {
+    background-color: #1A1C1E; 
+    padding: 100px 50px;
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+}
+
+.services h2 {
+    color: white;
+    margin-bottom: 60px;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.service-class {
+    display: inline-block;
+    width: 30%;
+    margin: 1%;
+    background: #25282C;
+    padding: 50px 30px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    vertical-align: top;
+    text-align: left;
+    white-space: normal; /* Fixes text wrapping */
+}
+
+/* The small label at the top of the card */
+.service-badge {
+    color: #007BFF;
+    font-family: monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.service-class h3 {
+    color: #FFFFFF;
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.service-class p {
+    color: #A0A0A0;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Hover State - Blue Glow Effect */
+.service-class:hover {
+    border-color: #007BFF;
+    transform: translateY(-15px);
+    background: #2a2e33;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 
+                0 0 20px rgba(0, 123, 255, 0.1);
+}
+.main-footer {
+    position: relative;
+    background-color: #0B0E14; /* Match your Hero background */
+    padding: 80px 50px 30px 50px;
+    color: white;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    white-space: nowrap; /* Keeps inline-block columns on one line */
+}
+
+.footer-col {
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    white-space: normal; /* Allows text to wrap inside the column */
+    margin-right: 3%;
+}
+
+.footer-col h4 {
+    color: #007BFF;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 2px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul li a {
+    color: #A0A0A0;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #007BFF;
+    padding-left: 5px; /* Subtle movement effect */
+}
+
+.footer-btn {
+    background: transparent;
+    border: 1px solid #007BFF;
+    color: #007BFF;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.footer-btn:hover {
+    background: #007BFF;
+    color: white;
+}
+
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: #666;
+    font-size: 13px;
+}
+.corner-logo {
+    position:fixed;
+    bottom: 20px;   /* Distance from bottom */
+    right: 30px;    /* Distance from right */
+    opacity: 0.6;   /* Makes it subtle */
+    transition: opacity 0.3s ease;
+}
+
+.corner-logo img {
+    width: 60px;    /* Keeps it small */
+    height: 60px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.corner-logo:hover {
+    opacity: 1;     /* Lights up when hovered */
+}
